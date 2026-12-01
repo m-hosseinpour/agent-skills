@@ -57,7 +57,6 @@ Each link opens the skill's `SKILL.md` — the instructions your agent reads.
 | [session-handoff](skills/session-handoff/SKILL.md) | Preserve decisions, evidence, and next steps across sessions. |
 | [structured-reasoning](skills/structured-reasoning/SKILL.md) | Work through nontrivial questions, uncertainty, and trade-offs. |
 | [systematic-debugging](skills/systematic-debugging/SKILL.md) | Find the cause of bugs before choosing a fix. |
-| [targeted-proxy-access](skills/targeted-proxy-access/SKILL.md) | Route selected blocked domains through a user-configured proxy. |
 | [trimming-project-instructions](skills/trimming-project-instructions/SKILL.md) | Manual-only where supported. Shorten oversized project instructions without losing essential guidance. |
 | [understanding-code-changes](skills/understanding-code-changes/SKILL.md) | Explain unfamiliar diffs in their project context. |
 | [validating-completed-tasks](skills/validating-completed-tasks/SKILL.md) | Check a completed task against its requirements and real acceptance paths. |
