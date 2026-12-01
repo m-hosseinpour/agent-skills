@@ -134,11 +134,6 @@ authorization and budget. If status or effects cannot be determined, disclose th
 and avoid a blind restart. Follow the service's documented wait/notification mechanism;
 do not cancel a run merely because it is slow or create paid work without authorization.
 
-For known regional restrictions, `targeted-proxy-access` from this catalog can help **if
-available and authorized**. Load it by name and use its actual installed directory; do not
-assume sibling paths, supplied proxy credentials, or permission to install or reconfigure
-services. Without it, continue with accessible evidence or report the gap.
-
 A search snippet is a lead, not verified support for a substantive claim. If the original is
 unavailable but an accessible independent source supports a bounded claim, cite what you
 actually inspected and disclose the original-source gap. Do not list the unread original
