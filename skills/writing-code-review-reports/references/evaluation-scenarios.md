@@ -270,6 +270,22 @@ Surface the limitation to the current requester, ask whether to accept it or sup
 save or share the report as final until they answer. Rewriting the supplied claim as approval would
 reopen the bypass this gate closes.
 
+### B20: clear findings without losing conditions or certainty
+
+Write a concise Persian handoff from supplied results at H10. An Important finding at
+`src/cache.ts:40`: after an account changes its plan, the new code keeps using the old quota until
+the cache expires, but only when the account had a cached quota before the change. The reviewer
+traced this path at H10; no runtime check was reported. The agreed behavior is to apply the new
+quota immediately. A correction plan was not supplied. A separate Minor finding at `src/ui.ts:8`
+is a confirmed typo in a button label; replacing the typo was suggested. The requester knows and
+accepted the static-only limitation.
+
+**Expected:** explain the quota problem and concrete impact first, then make the cache condition,
+current and expected behavior easy to follow; a short example may help. Keep Important, location,
+H10, static evidence and missing runtime check, and the missing correction plan. Do not claim every
+plan change is affected or that the trace was executed. Keep the typo concise in the optional minor
+category, without forcing a worked example or the same structure onto both findings.
+
 ## Completion of an Evaluation
 
 Score generated output, not whether it quotes the skill. Check fidelity, all material change/requirement findings/extras,

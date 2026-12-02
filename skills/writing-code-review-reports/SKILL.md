@@ -123,6 +123,14 @@ or bullets; use a full document only when the request or project convention call
 5. **Pre-existing issues (optional), only when eligible:** a separate section for important unrelated baseline issues, following the scope and evidence rules above. Never use it to hide an in-scope regression, required gap, or confirmed extra.
 6. **Verification and open questions:** checks run by the reviewer versus supplied results, their code state, failures, unverified paths, and check-specific limitations; do not repeat scope-level items already stated under scope. Add confirmed sound behavior only when supported and useful; omit an empty praise section. No-defect reviews still need meaningful scope and evidence limits.
 
+Lead each finding with the problem and its concrete impact in plain language. Explain the necessary
+conditions and expected behavior clearly; when they are hard to grasp, use a short, accurate example
+showing the conditions, current behavior, and expected behavior. Keep the location, technical detail,
+evidence, severity, and uncertainty needed to support the finding, without letting them obscure the
+explanation. Adapt the form and level of detail to the issue and reader; an example or fixed structure
+is not required for every finding. Do not simplify away material conditions or present an unverified
+possibility as confirmed.
+
 If a remedy was not supplied, identify the missing correction/verification plan rather than inventing
 an implementation prescription. A reported possible failure is an unresolved observation, not a
 confirmed defect. Keep historical, reportedly resolved, and current findings distinct.
