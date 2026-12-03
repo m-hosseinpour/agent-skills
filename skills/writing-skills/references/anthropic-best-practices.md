@@ -8,6 +8,7 @@ Use when choosing a skill's structure, examples, or portability boundaries. This
 - [Choosing the instruction shape](#choosing-the-instruction-shape)
 - [Descriptions and boundaries](#descriptions-and-boundaries)
 - [Resource navigation](#resource-navigation)
+- [Diagram previews](#diagram-previews)
 - [Executable helpers](#executable-helpers)
 - [Useful evidence](#useful-evidence)
 
@@ -70,6 +71,10 @@ A useful entry point says both when and why:
 The sentence above illustrates wording, not a file bundled with writing-skills. In a real `SKILL.md`, link to `references/reconciliation.md`. Keep actual links relative to their containing file and resolve commands from the loaded skill root. Do not assume the project's working directory is the skill directory.
 
 Keep primary resources directly linked from `SKILL.md`. A reference can link to a related guide, but a long chain should not hide essential decisions. Give longer guides a contents list or split them by need. A main-body rule and its reference must agree; examples and historical snapshots are not competing instruction owners.
+
+## Diagram Previews
+
+For SVG previews, run `node <skill-dir>/scripts/render-graphs.mjs <target-skill-dir>`. The helper requires Node.js and Graphviz `dot`. It expects one graph per top-level `dot` fence (up to three leading spaces, not inside a list or blockquote), writes numbered SVGs to the target's `diagrams/`, and refuses existing output files. Use `--output-dir <new-directory>` for another destination. Unsupported indented or quoted fences fail explicitly; separate graphs are rendered separately. Render only trusted DOT inputs: the helper does not sandbox Graphviz or sanitize SVG for publication.
 
 ## Executable Helpers
 

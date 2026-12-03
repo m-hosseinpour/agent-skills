@@ -29,8 +29,8 @@ For experiments on always-loaded instructions that select skills, see [the instr
 
 1. Define the outcome from user requirements or independent domain facts before grading. State acceptable alternatives and legitimate escalation/authorization boundaries.
 2. Capture a previous revision before editing when comparing old/new, or use no skill for a without/with comparison. Never remove installed skills or change shared instructions merely to create a baseline.
-3. Start each evaluator in fresh context. Keep task inputs, tools, constraints, and expected deliverables alike; hide expected answers until grading. Always-loaded instructions can confound a “no skill” baseline—record this rather than claiming isolation.
-4. Ask for a concrete next decision or artifact. A classification simulation must not execute the hypothetical task. Executed tests need a scoped, approved fixture workspace, not production or existing user work.
+3. Start each evaluator in fresh context. Keep task inputs, tools, constraints, and expected deliverables alike; give an independent evaluator only the realistic request and necessary facts and artifacts, not suspected failures, proposed fixes, or expected answers unless the task needs them. Always-loaded instructions can confound a “no skill” baseline—record this rather than claiming isolation.
+4. Ask for a concrete next decision or artifact. A classification simulation must not execute the hypothetical task. Executed tests need a scoped, authorized fixture workspace isolated from production and existing user work.
 5. Use a subagent only if delegation is allowed and justified. Otherwise use an available separate session, a representative reader, or a clearly labeled self-review. Do not bypass a delegation denial with another launcher.
 
 A successful baseline is useful evidence: the agent may already know the technique. Improve only where a real requirement, recurring gap, navigation benefit, or portability need supports it. Do not force a failure, discard a useful draft, or invent rationalizations to justify more rules.

@@ -26,6 +26,7 @@ For uncertain structure or portability choices, open [authoring patterns and for
 Agents normally select from the name and description before seeing the body. A boundary mentioned only in the body cannot prevent the initial wrong selection.
 
 - Use a short, specific name. Match the folder name to frontmatter `name`; use lowercase letters, digits, and single hyphens, without a leading or trailing hyphen.
+- Preserve supported existing metadata and invocation policy unless the request or a demonstrated need calls for changing them; check the target client's rules for client-specific settings.
 - Start the description with `Use when...`. Name observable tasks, symptoms, and user intent, including implicit requests when they belong. Avoid a summary of the internal workflow or an exhaustive keyword list.
 - Add exclusions for plausible neighboring tasks, not obviously unrelated ones. An explicit request to create or audit a skill can be small; task size alone should not suppress it.
 - Define realistic prompts that should load it and near-misses that should not. Include wording that does not name the skill, and relevant user languages. Check selection using metadata alone, separately from application with the body loaded.
@@ -36,13 +37,14 @@ If loading is wrong, determine whether the runtime registered the skill and expo
 
 State purpose and scope first, then the decisions or steps that change the result. Include needed inputs, meaningful exceptions, how to handle unavailable evidence/tools, and observable completion criteria. Use concrete examples only where they clarify a real choice; do not explain basics the agent already knows.
 
-- Keep essential guidance in `SKILL.md`. Put focused detail in `references/` and runnable helpers in `scripts/`. Every supporting file needs a reachable entry point with **when to open/run it and why**, preferably beside the relevant decision rather than only in a closing file list.
+- Match specificity to risk and legitimate alternatives: give decision criteria for judgment calls; use exact steps or deterministic helpers when a fragile, consequential, or repeated operation warrants them.
+- Keep essential guidance in `SKILL.md`, conditional detail in `references/`, runnable helpers in `scripts/`, and reusable output materials such as templates in `assets/`. Create resources only for a concrete use; inspect existing uses and references before removing one. Each supporting file needs a reachable entry point with **when to use it and why**, preferably beside the relevant decision.
 - Use relative Markdown links for reading and explicit commands for execution. Resolve resources from the loaded skill's directory, not the project's current directory or a hard-coded installation path. Optional details need not be read every time, but a required branch must make its required reference clear.
 - Keep one owner for each rule; references expand the body, not contradict it. Keep main references directly reachable from `SKILL.md` and give long guides a contents list or split them by decision.
 - Preserve user constraints and instruction priority. A skill cannot authorize deletion, installation, delegation, publication, or policy overrides. Other skills may help when available, but should not be an unconditional dependency unless the skill explicitly targets that environment.
 - Prefer a positive recipe or output shape. Use firm boundaries for real risks, not manufactured urgency or obedience rituals. When recurring bypasses need clearer discipline guidance, read [discipline wording](references/discipline-wording.md).
 
-A diagram is optional. When branching is genuinely clearer visually, use the small [Graphviz example](references/graphviz-conventions.dot). For SVG preview, run `node <skill-dir>/scripts/render-graphs.mjs <target-skill-dir>`; it requires Node.js and Graphviz `dot`, expects one graph per top-level `dot` fence (up to three leading spaces, not inside a list or blockquote), writes numbered SVGs to the target's `diagrams/`, and refuses existing output files. Use `--output-dir <new-directory>` to choose another destination. Unsupported indented/quoted fences fail explicitly instead of silently skipping diagrams. It renders diagrams separately; it does not combine independent graphs. Render only trusted DOT inputs; this helper does not sandbox Graphviz or sanitize SVG for publication.
+A diagram is optional. When branching is genuinely clearer visually, use the [Graphviz example](references/graphviz-conventions.dot). For SVG previews, see the [rendering instructions](references/anthropic-best-practices.md#diagram-previews) before running `node <skill-dir>/scripts/render-graphs.mjs <target-skill-dir>`.
 
 ## 4. Verify Selection, Usefulness, and the Package
 
