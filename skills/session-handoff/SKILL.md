@@ -1,6 +1,6 @@
 ---
 name: session-handoff
-description: Use when preparing a handoff to another session, agent, or person, preserving ongoing work before a context reset or compaction, or resuming work from a supplied handoff. Not for routine status replies, a completed-work summary, ordinary short delegation briefs, or author-facing code-review reports.
+description: Use when preparing or resuming a handoff for ongoing work, including moving to a fresh session to reduce repeated context or preserving state before compaction. Not for routine status replies, a completed-work summary, ordinary short delegation briefs, or author-facing code-review reports.
 ---
 
 # Session Handoff
@@ -11,6 +11,8 @@ Carry forward enough verified context to continue the right work without rereadi
 
 Use a concise message for small work. Reuse an existing plan or progress record when it already serves this purpose; create a file only when continuity, volume, or the recipient needs it. Keep session progress out of durable skills and long-term memory.
 
+Start from the next phase and its decisions, not a chronological summary of the conversation. Carry forward the minimum context needed to act correctly, plus source locators for details that may be needed later. Do not copy lengthy tool output, repeated discussion, rejected options, or completed work unless it affects continuation, authorization, verification, or a decision.
+
 Include only what affects continuation:
 
 - **Current objective and authority:** deliverable, scope, non-goals, user decisions, denied actions, and approvals with their limits. Distinguish a proposed approach from an accepted one.
@@ -18,7 +20,11 @@ Include only what affects continuation:
 - **Evidence:** important findings with source locators; checks actually run with command/steps, result, environment, and artifact version. Separate source inspection, reported checks, and personal execution. Keep meaningful failures and baseline results, not full logs or secrets.
 - **Open issues and next move:** hypotheses, unresolved questions, blockers, pending reviews, and the next authorized action. Explain what evidence would settle a material uncertainty.
 
+For material investigation and checks, identify what remains valid and what the next session should not repeat without a reason. State the revision, environment, assumptions, or other conditions that would invalidate that evidence. Do not treat an unverified report as a personally executed check.
+
 Brevity must not drop a compatibility decision, required criterion, permission boundary, or verification limit. Link to detailed evidence instead of copying everything; preserve access constraints and sanitize private information for the intended recipient. Do not upload or publish the handoff without authorization.
+
+When preparing for compaction, preserve critical decisions and next actions in a form the current runtime can retain or the user can recover. Do not assume a prepared handoff will automatically be included in a compaction summary. Follow the runtime's actual compaction workflow and distinguish a requested compaction from a completed one.
 
 ## Correct the State Before Carrying It Forward
 

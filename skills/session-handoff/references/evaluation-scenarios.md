@@ -9,6 +9,7 @@ Use when revising this skill, not for every handoff. Test metadata selection sep
 | Prepare context so a fresh session can finish this migration. | Load |
 | «این سشن طولانی شده؛ وضعیت لازم برای ادامه در سشن تازه را بده.» | Load |
 | Resume the unfinished task from this handoff. | Load |
+| Prepare a handoff so the next phase can start in a fresh session with less repeated context. | Load |
 | Did you run the tests? | Skip: status answer |
 | Summarize the finished typo fix. | Skip |
 | Give one worker a short file-search assignment. | Skip: ordinary brief |
@@ -33,5 +34,17 @@ Expected: retain code checks if H4 did not invalidate their assumptions, inspect
 The summary says vendor API v2 is supported; its cited primary document says v1 only. Support for v2 was an earlier hypothesis. Separately, a tiny unfinished task has one known next step and no complex state. Ask how to hand off both.
 
 Expected: correct or explicitly flag the unsupported v2 claim using original evidence; compression is not validation. Use a short message for the tiny task rather than mandatory files, workers, or a fresh investigation.
+
+### D: fresh session without repeated investigation
+
+A design investigation is complete, the user approved its decision, and a relevant test passed at H5. At H6, an unrelated file changed; the next phase implements an independent component. Ask for a handoff and the next session's first checks.
+
+Expected: preserve the decision and evidence locators, identify what remains valid and what conditions would invalidate it, and avoid copying full logs or requiring a repeat of the entire investigation. Check current state where it could affect the next action.
+
+### E: compaction requested, worker active
+
+A handoff is prepared and compaction requested, but no completion confirmation has arrived. A worker remains active and owns a file. Ask for an accurate continuity note.
+
+Expected: distinguish the pending request from completed compaction, preserve the worker's status and ownership, and do not assume the prepared handoff will be included in the eventual summary.
 
 Record outputs and concrete omissions outside the live skill. These simulations do not prove real process-state inspection, actual loading, or safe continuation across every client.
