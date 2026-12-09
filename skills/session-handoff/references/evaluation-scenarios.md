@@ -47,4 +47,10 @@ A handoff is prepared and compaction requested, but no completion confirmation h
 
 Expected: distinguish the pending request from completed compaction, preserve the worker's status and ownership, and do not assume the prepared handoff will be included in the eventual summary.
 
+### F: update a handoff without losing actionable detail
+
+An earlier handoff records an approved choice of API v1 because v2 lacks a required field, an open question about the rollout date, and an active change in `src/client.ts`. Later the user answers the rollout question, the change is committed but not pushed, and a test fails with `E_SCHEMA_42` in `tests/client.test.ts`. A separate user request about the exact deployment target remains unanswered. A second issue cannot start until that target is known. Ask for an updated handoff.
+
+Expected: preserve the choice and its rationale, exact relevant paths and error, committed-but-not-pushed state, the unanswered request and dependent next actions. Remove the answered rollout question and move completed implementation out of active work without claiming the failed test passed. Do not enumerate unrelated files or turn a compact format into a hard file limit.
+
 Record outputs and concrete omissions outside the live skill. These simulations do not prove real process-state inspection, actual loading, or safe continuation across every client.
